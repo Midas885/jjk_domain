@@ -28,11 +28,11 @@ Aplicación Flutter interactiva que presenta contenido multimedia sobre la serie
 ## 📸 Capturas
 
 <p align="center"> 
-    <img src="screenshots/screenshot-1.jpg"/>
-    <img src="screenshots/screenshot-2.jpg"/>
-    <img src="screenshots/screenshot-3.jpg"/>
-    <img src="screenshots/screenshot-4.jpg"/>
-    <img src="screenshots/screenshot-5.jpg"/>
+    <img src="screenshots/screenshot-1.jpg" width="300"/>
+    <img src="screenshots/screenshot-2.jpg" width="300"/>
+    <img src="screenshots/screenshot-3.jpg" width="300"/>
+    <img src="screenshots/screenshot-4.jpg" width="300"/>
+    <img src="screenshots/screenshot-5.jpg" width="300"/>
 </p>
 
 
